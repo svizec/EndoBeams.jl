@@ -140,7 +140,7 @@ bcs = constructor_boundary_conditions(fixed_dofs, free_dofs, flag_cylindrical, f
 # SDF
 # -------------------------------------------------------------------------------------------
 
-sdf = constructor_discrete_sdf("examples/input_stent/arcStretchObj.vtk", rWireSection, false)
+sdf = constructor_discrete_SDF("examples/input_stent/arcStretchObj.vtk", rWireSection, false)
 
 # -------------------------------------------------------------------------------------------
 # Final configuration
